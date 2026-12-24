@@ -1,5 +1,0 @@
-__pycache__/
-*.py[cod]
-.env
-rin_state.json
-web_words.json
